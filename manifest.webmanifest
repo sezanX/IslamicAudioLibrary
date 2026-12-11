@@ -1,0 +1,23 @@
+{
+  "name": "Islamic Audio Library - Free Copyright-Free Islamic Audio & Vocals-Only Nasheeds",
+  "short_name": "Islamic Audio Library",
+  "description": "Download free, 100% copyright-free Islamic audio, vocals-only acapella nasheeds, Ramadan background vocals, and halal ambient sounds in 320kbps MP3 for YouTube, vlogs, and podcasts.",
+  "start_url": "https://islamic-audio-library.findo-fyi.workers.dev/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
